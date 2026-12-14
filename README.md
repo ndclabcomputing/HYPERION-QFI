@@ -5,6 +5,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Julia](https://img.shields.io/badge/Julia-1.12%2B-9558B2?logo=julia)](https://julialang.org/)
 [![CUDA](https://img.shields.io/badge/GPU-CUDA.jl-76B900?logo=nvidia)](https://cuda.juliagpu.org/)
+[![DOI](https://zenodo.org/badge/github/1494468127.svg)](https://doi.org/10.5281/zenodo.25139228)
+
 <!-- After enabling this repository on Zenodo and publishing release v1.0.0, paste the Zenodo DOI badge below: -->
 <!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
 
@@ -93,13 +95,15 @@ The script automatically writes all numerical validation tables and phase-space 
 If you use **HYPERION-QFI** in your research, please cite the software metadata in [`CITATION.cff`](CITATION.cff) and the associated manuscript:
 
 ```bibtex
-@software{Ribeiro_HYPERION_QFI_2026,
-  author       = {Ribeiro, Maur{\'\i}cio Aparecido},
-  title        = {{HYPERION-QFI: Non-Markovian Gravitational Memory, Open Krylov Complexity, and Wada Quantum Metrology Suite}},
-  year         = {2026},
-  version      = {1.0.0},
-  institution  = {Nonlinear Dynamics \& Computing Lab (NDC Lab)},
-  url          = {https://github.com/YOUR_USERNAME/hyperion-qfi}
+@software{nonlinear_dynamics_and_computing_lab_2026_25209081,
+  author       = {Mauricio A. Ribeiro},
+  title        = {ndclabcomputing/HYPERION-QFI: HYPERION-QFI- V1.0.0},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {V1.0.0},
+  doi          = {10.5281/zenodo.25209081},
+  url          = {https://doi.org/10.5281/zenodo.25209081},
 }
 ```
 
