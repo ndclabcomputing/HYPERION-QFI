@@ -7,6 +7,7 @@
 [![CUDA](https://img.shields.io/badge/GPU-CUDA.jl-76B900?logo=nvidia)](https://cuda.juliagpu.org/)
 [![DOI](https://zenodo.org/badge/github/1494468127.svg)](https://doi.org/10.5281/zenodo.25139228)
 
+
 <!-- After enabling this repository on Zenodo and publishing release v1.0.0, paste the Zenodo DOI badge below: -->
 <!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
 
